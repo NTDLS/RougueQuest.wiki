@@ -1,5 +1,5 @@
 Welcome to the RougueQuest wiki!
 
-Check out the [editor](Editor) documentation.
+We're just getting started here, so check out the [gameplay](Gameplay) or the [editor](Editor) documentation.
 
 
